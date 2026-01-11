@@ -51,7 +51,7 @@ export default function Footer() {
                 Fusion Calling
               </Link>
               <p className="text-xs text-white/60">
-                © 2025 MrAlaminH. All rights reserved.
+                © 2025 TomsonL. All rights reserved.
               </p>
             </div>
 
@@ -77,21 +77,21 @@ export default function Footer() {
             {/* Social Media Links */}
             <div className="flex items-center gap-4">
               <Link
-                href="https://x.com/MrAlaminH"
+                href="#"
                 className="text-white hover:text-orange-600 transition-colors"
                 aria-label="Twitter"
               >
                 <Twitter className="h-5 w-5" />
               </Link>
               <Link
-                href="https://x.com/MrAlaminH"
+                href="#"
                 className="text-white hover:text-orange-600 transition-colors"
                 aria-label="LinkedIn"
               >
                 <Linkedin className="h-5 w-5" />
               </Link>
               <Link
-                href="https://x.com/MrAlaminH"
+                href="#"
                 className="text-white hover:text-orange-600 transition-colors"
                 aria-label="Facebook"
               >
